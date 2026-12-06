@@ -43,7 +43,7 @@ window.PROFILE_DATA = {
       oracleLabel: "造物靈匠吉言",
       oracleText:
         "「處女座的細膩別只拿來抓藍芽開關，把這份敏銳對準 Prompt，全宇宙的 AI 都會乖乖聽懂你。」",
-      projectsTitle: "代表實作專案",
+      projectsTitle: "代表實作與企劃作品",
       credsTitle: "技術能力與專業證照",
       certsSubTitle: "榮譽獎項與認證清單",
       filterAll: "全部 (8)",
@@ -104,7 +104,7 @@ window.PROFILE_DATA = {
       oracleLabel: "Virgo Artisan Note",
       oracleText:
         "\"Don't reserve Virgo's precision solely for debugging Bluetooth toggles—aim that sharpness at your Prompts and systems, and everything clicks.\"",
-      projectsTitle: "Featured Projects",
+      projectsTitle: "Featured Projects & Proposals",
       credsTitle: "Technical Stack & Credentials",
       certsSubTitle: "Honors & Certifications",
       filterAll: "All (8)",
@@ -183,9 +183,9 @@ window.PROFILE_DATA = {
       nameZh: "商業嗅覺",
       nameEn: "Business Acumen",
       descZh:
-        "結合商務科技管理背景與 TBSA 商業企劃進階檢定、CERPS ERP 生管製造認證，設計校園未來超市 QR Code 點餐系統時兼顧顧客體驗與後台營運管理效率。",
+        "結合商務科技管理背景與 TBSA 商業企劃進階檢定、CERPS ERP 生管製造認證，設計校園未來超市點餐系統與《鄰里藥速達》長照服務企劃時，兼顧商業模型、顧客體驗與落地營運。",
       descEn:
-        "Combines TBSA Business Planning & CERPS ERP credentials to design user-friendly commercial workflows such as the campus QR ordering system."
+        "Combines TBSA Business Planning & CERPS ERP credentials to design viable service models like the Future Mart ordering system and Neighborhood Pharmacy Express proposal."
     },
     {
       key: "execution",
@@ -251,6 +251,36 @@ window.PROFILE_DATA = {
       linkUrl: "https://lohas.vaserver.com/meals/index.php",
       linkLabelZh: "開啟線上展示網站",
       linkLabelEn: "Open Live Demo"
+    },
+    {
+      index: "03",
+      period: "2026/12",
+      titleZh: "鄰里藥速達 — 長照 Plus 創新服務提案",
+      titleEn: "Neighborhood Pharmacy Express — Long-Term Care Plus Proposal",
+      summaryZh:
+        "針對高齡長輩日間照護真空期與數位門檻痛點所規劃的創新服務提案：採「去軟體化」長輩一鍵語音呼叫、子女遠端授權把關，串聯社區健保藥局與認證鄰里幫手完成安全領藥交接。",
+      summaryEn:
+        "Service design proposal bridging daytime elder care gaps: zero-app voice ordering for seniors, remote authorization for families, and tamper-evident handoff with neighborhood pharmacies.",
+      metricsZh: ["9 頁完整企劃簡報", "去軟體化語音互動", "4 步驟安全交接閉環", "$199 / $699 訂閱模型"],
+      metricsEn: ["9-Slide Pitch Deck", "Zero-App Voice UX", "4-Step Safe Handoff", "8-Week MVP Plan"],
+      bulletsZh: [
+        "核心產品架構：長輩語音呼叫自動轉單、子女端遠端代管與用藥日曆同步、社區認證幫手與健保藥局直連。",
+        "安全交接閉環：一次性防拆編號密封袋、熟面孔鄰里認證與全程軌跡拍照存證，降低證件交付風險。",
+        "商業與驗證路徑：規劃單次體驗（$199）、安心月費（$699）與 15% 藥局分潤機制，以及八週三階段 MVP 實測指標。"
+      ],
+      bulletsEn: [
+        "Three-sided architecture: voice-triggered senior requests, remote family approval & medication calendar, and verified local helpers.",
+        "Closed-loop safety handoff: numbered tamper-evident pouches, photo verification, and real-time tracking.",
+        "Sustainable business model ($199 pay-per-use / $699 monthly plan) paired with an 8-week MVP validation roadmap."
+      ],
+      tags: ["服務設計", "商業企劃", "長照科技", "去軟體化 UX", "Pitch Deck"],
+      linkUrl: "https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fbtt45452.github.io%2Fpersonal-card%2Ffiles%2Flingli-yaosuda-longterm-care-plus.pptx",
+      linkLabelZh: "線上預覽簡報",
+      linkLabelEn: "Preview Slides",
+      secondaryUrl: "files/lingli-yaosuda-longterm-care-plus.pptx",
+      secondaryLabelZh: "下載簡報 (.pptx)",
+      secondaryLabelEn: "Download PPTX",
+      downloadName: "鄰里藥速達 — 長照 Plus 創新服務提案.pptx"
     }
   ],
 

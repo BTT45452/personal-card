@@ -259,10 +259,17 @@
             </div>
             <div class="project-footer">
               <div class="tag-list">${tags}</div>
-              <a href="${p.linkUrl}" target="_blank" rel="noopener noreferrer" class="project-link">
-                <span>${zh ? p.linkLabelZh : p.linkLabelEn}</span>
-                <span aria-hidden="true">↗</span>
-              </a>
+              <div class="project-links">
+                <a href="${p.linkUrl}" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <span>${zh ? p.linkLabelZh : p.linkLabelEn}</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                ${p.secondaryUrl ? `
+                  <a href="${p.secondaryUrl}" download="${p.downloadName || ""}" class="project-link secondary-link">
+                    <span>${zh ? p.secondaryLabelZh : p.secondaryLabelEn}</span>
+                    <span aria-hidden="true">↓</span>
+                  </a>` : ""}
+              </div>
             </div>
           </article>`;
       })
