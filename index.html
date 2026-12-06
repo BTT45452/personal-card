@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>吳祥麒 Xiang-Qi Wu｜造物靈匠 · 互動體驗與軟體開發個人名片</title>
+  <meta name="description" content="吳祥麒（造物靈匠 · 處女座）個人數位名片：致理科技大學商務科技管理系，專注於 Unity / C# 互動體驗、智慧體感地墊與 Web 資料庫系統開發，將生硬技術轉化為使用者玩得懂的體驗。" />
+
+  <!-- Open Graph / Social Share Meta -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://btt45452.github.io/personal-card/" />
+  <meta property="og:title" content="吳祥麒 Xiang-Qi Wu｜造物靈匠 · 個人數位名片" />
+  <meta property="og:description" content="AI 互動企劃 × 軟體體驗設計 × Web 系統開發｜把科技做成互動展演的實踐力。" />
+  <meta property="og:image" content="https://btt45452.github.io/personal-card/assets/ai-natal-chart.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#141022" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2318122b'/%3E%3Cpolygon points='32,8 54,20 54,44 32,56 10,44 10,20' fill='none' stroke='%23e6c67a' stroke-width='3'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-size='24' font-family='serif' font-weight='bold' fill='%23e6c67a'%3E%E5%90%B3%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Top Utility Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand-mark" aria-label="回到頂部">
+        <span class="brand-hex">◆</span>
+        <span class="brand-text">XQ <span class="brand-sep">//</span> <span data-i18n="archetypeShort">造物靈匠</span></span>
+      </a>
+
+      <nav class="topbar-actions" aria-label="名片操作工具列">
+        <button type="button" class="icon-btn" id="langToggle" title="切換語言 / Switch Language">
+          <span id="langLabel">EN</span>
+        </button>
+        <button type="button" class="icon-btn" id="themeToggle" title="切換深淺主題" aria-label="切換深淺主題">
+          <span id="themeIcon">☀</span>
+        </button>
+        <button type="button" class="pill-btn ghost" id="privacyToggle" title="切換公開/完整聯絡資訊">
+          <span class="dot" id="privacyDot"></span>
+          <span id="privacyLabel" data-i18n="publicMode">公開模式</span>
+        </button>
+        <button type="button" class="pill-btn primary" id="openShareBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          <span data-i18n="shareCard">分享名片</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero Business Card -->
+    <section class="hero-card reveal" id="heroCard" aria-label="個人名片主卡">
+      <div class="hero-card-shine" aria-hidden="true"></div>
+
+      <div class="hero-top">
+        <div class="avatar-wrap">
+          <img
+            src="assets/avatar.jpg"
+            alt="吳祥麒大頭貼"
+            class="avatar-img"
+            id="avatarImg"
+            onerror="this.style.display='none'; document.getElementById('avatarFallback').style.display='flex';"
+          />
+          <div class="avatar-fallback" id="avatarFallback" aria-hidden="true">吳</div>
+          <span class="status-badge" title="開放實習 / 專案合作">
+            <span class="pulse-dot"></span>
+            <span data-i18n="statusAvailable">開放實習 &amp; 合作</span>
+          </span>
+        </div>
+
+        <div class="hero-identity">
+          <div class="eyebrow-row">
+            <span class="innora-tag">INNORA • AI 命盤認證</span>
+            <span class="zodiac-tag" data-i18n="zodiac">處女座 · Virgo</span>
+          </div>
+
+          <h1 class="hero-name">
+            <span class="name-zh">吳祥麒</span>
+            <span class="name-en">Xiang-Qi Wu</span>
+          </h1>
+
+          <div class="archetype-title">
+            <span class="archetype-gold" data-i18n="archetype">造物靈匠</span>
+            <span class="archetype-sub" data-i18n="roleSubtitle">AI 互動企劃 × 軟體體驗設計 × Web 系統開發</span>
+          </div>
+
+          <p class="hero-bio" data-i18n="heroBio">
+            致理科技大學商務科技管理系（四技日間部）。擅長以 C# / Unity 串接藍牙體感硬體，並具備 PHP / MySQL 全端開發與商業企劃思維，致力於將生硬技術轉化為使用者直覺、玩得懂的互動體驗。
+          </p>
+        </div>
+      </div>
+
+      <div class="hero-meta-grid">
+        <div class="meta-item">
+          <span class="meta-label" data-i18n="labelSchool">學歷背景</span>
+          <span class="meta-value" data-i18n="valSchool">致理科技大學 · 商務科技管理系</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label" data-i18n="labelLocation">活動地區</span>
+          <span class="meta-value" data-i18n="valLocation">新北市 · 台北市（金山 / 板橋）</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label" data-i18n="labelTarget">目標領域</span>
+          <span class="meta-value" data-i18n="valTarget">軟體工程 / 互動體驗 / 資訊系統實習</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label" data-i18n="labelContact">聯絡信箱</span>
+          <span class="meta-value mono" id="contactEmailDisplay">xc916019@gmail.com</span>
+        </div>
+      </div>
+
+      <!-- Private-toggleable extra details -->
+      <div class="extra-contact-bar" id="extraContactBar" hidden>
+        <div class="extra-chip">
+          <span class="meta-label" data-i18n="labelPhone">行動電話</span>
+          <a href="tel:0968065105" class="mono link-gold" id="phoneValue">0968-065-105</a>
+        </div>
+        <div class="extra-chip">
+          <span class="meta-label" data-i18n="labelCampusEmail">校園信箱</span>
+          <span class="mono" id="campusEmailValue">11233111@gm.chihlee.edu.tw</span>
+        </div>
+      </div>
+
+      <!-- Primary Action Buttons -->
+      <div class="hero-actions">
+        <button type="button" class="action-btn primary" id="copyEmailBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span data-i18n="copyEmail">複製 Email</span>
+        </button>
+
+        <button type="button" class="action-btn secondary" id="downloadVcfBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+          <span data-i18n="saveVcard">加入通訊錄 (.vcf)</span>
+        </button>
+
+        <a href="https://github.com/BTT45452" target="_blank" rel="noopener noreferrer" class="action-btn secondary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          <span>GitHub</span>
+        </a>
+
+        <a href="https://lohas.vaserver.com/meals/index.php" target="_blank" rel="noopener noreferrer" class="action-btn secondary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          <span data-i18n="liveWebDemo">點餐系統展示</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Bento Grid: AI Natal Radar + Insights -->
+    <section class="section reveal" aria-labelledby="radarSectionTitle">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">INNORA • AI NATAL PROFILE</span>
+          <h2 id="radarSectionTitle" class="section-title" data-i18n="radarTitle">AI 命盤能力雷達與特質解析</h2>
+        </div>
+        <button type="button" class="text-btn" id="openNatalBtn" data-i18n="viewOriginalCard">查看原始 AI 命盤圖卡 →</button>
+      </div>
+
+      <div class="natal-grid">
+        <div class="card radar-card">
+          <div class="radar-container" id="radarChartMount" aria-label="六維能力雷達圖"></div>
+          <p class="radar-hint" data-i18n="radarHint">點擊或滑過任一維度，查看對應的實作佐證</p>
+        </div>
+
+        <div class="natal-details">
+          <div class="card dimension-detail-card" id="dimensionInspector">
+            <div class="inspector-top">
+              <span class="inspector-badge" id="inspectorScore">78 / 100</span>
+              <h3 class="inspector-title" id="inspectorName">行動執行</h3>
+            </div>
+            <p class="inspector-desc" id="inspectorDesc"></p>
+            <div class="dimension-pills" id="dimensionPills"></div>
+          </div>
+
+          <div class="card quote-grid">
+            <div class="quote-block">
+              <span class="quote-label" data-i18n="fitDirectionLabel">適合方向</span>
+              <p class="quote-text" data-i18n="fitDirectionText">
+                AI 互動企劃或產品體驗設計。具備把科技做成互動展演的實踐力，能將生硬技術轉為使用者玩得懂的體驗。
+              </p>
+            </div>
+            <div class="quote-divider"></div>
+            <div class="quote-block">
+              <span class="quote-label" data-i18n="oracleLabel">造物靈匠吉言</span>
+              <p class="quote-text oracle" data-i18n="oracleText">
+                「處女座的細膩別只拿來抓藍芽開關，把這份敏銳對準 Prompt，全宇宙的 AI 都會乖乖聽懂你。」
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="section reveal" aria-labelledby="projectsSectionTitle">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">SELECTED WORKS</span>
+          <h2 id="projectsSectionTitle" class="section-title" data-i18n="projectsTitle">代表實作專案</h2>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <!-- Tech Stack & Credentials -->
+    <section class="section reveal" aria-labelledby="credsSectionTitle">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">SKILLS &amp; CREDENTIALS</span>
+          <h2 id="credsSectionTitle" class="section-title" data-i18n="credsTitle">技術能力與專業證照</h2>
+        </div>
+      </div>
+
+      <div class="skills-grid" id="skillsGrid"></div>
+
+      <div class="card certs-card">
+        <div class="certs-head">
+          <h3 class="certs-title" data-i18n="certsSubTitle">榮譽獎項與認證清單</h3>
+          <div class="cert-filters" role="tablist" aria-label="證照分類篩選">
+            <button type="button" class="filter-chip active" data-filter="all" data-i18n="filterAll">全部 (8)</button>
+            <button type="button" class="filter-chip" data-filter="honor" data-i18n="filterHonor">榮譽獎項</button>
+            <button type="button" class="filter-chip" data-filter="tech" data-i18n="filterTech">資訊與資料庫</button>
+            <button type="button" class="filter-chip" data-filter="biz" data-i18n="filterBiz">ERP 與商務企劃</button>
+          </div>
+        </div>
+        <div class="certs-list" id="certsList"></div>
+      </div>
+    </section>
+
+    <!-- Journey / Timeline -->
+    <section class="section reveal" aria-labelledby="journeyTitle">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">BACKGROUND</span>
+          <h2 id="journeyTitle" class="section-title" data-i18n="journeyTitle">成長脈絡與實踐態度</h2>
+        </div>
+      </div>
+      <div class="timeline-grid" id="timelineGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-note">
+        <span data-i18n="footerCredit">吳祥麒 Xiang-Qi Wu · 造物靈匠數位名片</span>
+        <span class="brand-sep">·</span>
+        <span id="footerModeTag" data-i18n="footerPublicNote">公開分享版（已隱藏敏感個資）</span>
+      </p>
+      <div class="footer-links">
+        <button type="button" class="text-btn" id="footerShareBtn" data-i18n="shareQrLink">開啟 QR Code 分享</button>
+        <button type="button" class="text-btn" id="printCardBtn" data-i18n="printCard">列印 / 存成 PDF</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Share & QR Modal -->
+  <div class="modal-backdrop" id="shareModal" hidden role="dialog" aria-modal="true" aria-labelledby="shareModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="section-kicker">SHARE DIGITAL CARD</span>
+          <h3 id="shareModalTitle" class="modal-title" data-i18n="shareModalTitle">分享吳祥麒的個人名片</h3>
+        </div>
+        <button type="button" class="icon-btn" id="closeShareModal" aria-label="關閉視窗">✕</button>
+      </div>
+
+      <div class="modal-body share-modal-body">
+        <div class="qr-box">
+          <canvas id="qrCanvas" width="220" height="220" aria-label="個人名片 QR Code"></canvas>
+          <span class="qr-caption" data-i18n="qrCaption">手機掃描即可開啟名片並一鍵加入通訊錄</span>
+        </div>
+
+        <div class="share-controls">
+          <div class="share-url-wrap">
+            <label for="shareUrlInput" class="meta-label" data-i18n="shareLinkLabel">名片分享網址</label>
+            <div class="url-row">
+              <input type="text" id="shareUrlInput" class="url-input mono" readonly />
+              <button type="button" class="pill-btn primary" id="copyUrlBtn" data-i18n="copy">複製</button>
+            </div>
+            <p class="local-warning" id="localFileHint" hidden data-i18n="localFileHint">
+              目前為本機檔案預覽（file://）。上傳至 GitHub Pages、Vercel 或 cPanel 後，上方 QR Code 與網址即可讓任何人直接掃碼開啟！
+            </p>
+          </div>
+
+          <div class="share-mode-box">
+            <label class="switch-row">
+              <input type="checkbox" id="modalFullModeCheck" />
+              <span data-i18n="includePhoneToggle">於分享連結中顯示手機與校園信箱（?mode=full）</span>
+            </label>
+          </div>
+
+          <div class="share-btn-row">
+            <button type="button" class="action-btn primary" id="nativeShareBtn">
+              <span data-i18n="nativeShare">系統分享（LINE / 社群）</span>
+            </button>
+            <button type="button" class="action-btn secondary" id="downloadQrBtn">
+              <span data-i18n="downloadQr">下載 QR Code 圖片</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Original Natal Chart Lightbox -->
+  <div class="modal-backdrop" id="natalModal" hidden role="dialog" aria-modal="true" aria-labelledby="natalModalTitle">
+    <div class="modal-card natal-modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="section-kicker">INNORA • AI 命盤原圖</span>
+          <h3 id="natalModalTitle" class="modal-title">造物靈匠 · 吳祥麒</h3>
+        </div>
+        <button type="button" class="icon-btn" id="closeNatalModal" aria-label="關閉圖卡">✕</button>
+      </div>
+      <div class="modal-body center">
+        <img src="assets/ai-natal-chart.jpg" alt="INNORA AI 命盤 - 吳祥麒 造物靈匠" class="natal-full-img" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="qr.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
